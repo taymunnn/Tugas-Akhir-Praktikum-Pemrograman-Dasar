@@ -177,12 +177,6 @@ if __name__ == "__main__":
         Soal(3, "Anime", "Ninja berambut pirang dari desa Konoha", "NARUTO", 1, 0, "mendatar"),
         Soal(4, "Pengetahuan Umum", "Benua terbesar di dunia", "ASIA", 1, 1, "menurun"),
         Soal(5, "Bahasa Indonesia", "Lawan kata dari 'besar'", "KECIL", 3, 5, "mendatar"),
-        Soal(6, "Pengetahuan Umum", "Negara di timur tengah", "OMAN", 3, 9, "menurun"),
-        Soal(7, "Bahasa Indonesia", "Arti Kata need", "BUTUH", 0, 5, "mendatar"),
-        Soal(8, "Bahasa Indonesia", "Arti kata name", "NAMA", 4, 7, "mendatar"),
-        Soal(9, "Pengetahuan Umum", "Baris di sholat", "SAF", 2, 1, "mendatar"),
-        Soal(10, "Bahasa Inggris", "Bahasa Inggris dari apa aja", "ANY", 4, 1, "mendatar")
-    from Nucleon.Runner import *
     ]
 
     jendela = tk.Tk()
